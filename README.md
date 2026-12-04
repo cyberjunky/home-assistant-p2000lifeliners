@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Deprecated and archived.** This integration is no longer maintained. For P2000 alerts in Home Assistant, see [home-assistant-p2000](https://github.com/cyberjunky/home-assistant-p2000).
+
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-orange.svg)](https://github.com/custom-components/hacs)  [![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)](https://www.python.org/) [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.me/cyberjunkynl/)
 
 # P2000 Lifeliners Sensor Component
